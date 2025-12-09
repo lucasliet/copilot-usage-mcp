@@ -2,8 +2,7 @@
 
 import { initialize } from './src/server.js';
 
-export const shutdownHandler = (signal) => {
-  console.log(`\n🔄 Encerrando Copilot Usage MCP Server... (sinal: ${signal})`);
+export const shutdownHandler = () => {
   process.exit(0);
 };
 
